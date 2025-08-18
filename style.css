@@ -1,14 +1,14 @@
 
 body {
   margin: 0;
-  padding: 0;
+  padding: 2.5rem 0;
   font-family: sans-serif;
   background-color: #f6eaea;
   display: flex;
   justify-content: center;
-  align-items: center;
-  height: 100vh;
+  min-height: 10vh; 
 }
+
 
 .container {
   background-color: #ffffff;
