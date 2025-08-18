@@ -1,5 +1,5 @@
 
-let tareas = [];
+/* let tareas = []; */
 
 const formulario = document.getElementById('formulario');
 const inputTarea = document.getElementById('tarea');
