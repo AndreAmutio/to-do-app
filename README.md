@@ -1,7 +1,7 @@
 # 📝 To-Do App con Filtrado de tareas
 
-TO-DO-APP es una aplicación web simple y funcional para gestionar tareas. Permite agregar tareas con categorías, filtrarlas dinámicamente
- y guardar la información en localStorage y sessionStorage para mantener los datos entre sesiones.
+TO-DO-APP es una aplicación web simple y funcional para gestionar tareas. Permite agregar tareas con categorías y filtrarlas a la vez.
+ Guardar la información en localStorage y sessionStorage para mantener los datos entre sesiones.
 
 ---
 
@@ -11,21 +11,21 @@ TO-DO-APP es una aplicación web simple y funcional para gestionar tareas. Permi
 - 🔍 Filtrar tareas por categoría (Trabajo, Estudio, Personal)
 - 🗑️ Eliminar tareas individuales o todas juntas
 - 💾 Guardado automático en localStorage y sessionStorage
-- 🌐 Filtro persistente mediante parámetros en la URL
-- 🎨 Estética personalizada con CSS suave y responsivo
+- 🌐 Filtro mediante parámetros en la URL
+- 🎨 Estética lograda con CSS (responsivo)
   
 ---
 
 ## 📦 Estructura del proyecto
- to-do-app/ ├── index.html      
+ to-do-app/ ==> index.html      
 * Estructura principal de la app ==> style.css
 * Estilos visuales personalizados ==> app.js          
 * Lógica de la aplicación (JS)
 ---
 
 ## 🧠 Tecnologías usadas
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript (DOM, localStorage, sessionStorage, URLSearchParams)
 ---
 
